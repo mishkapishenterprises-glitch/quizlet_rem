@@ -2,8 +2,8 @@ import requests
 from bs4 import BeautifulSoup
 import cloudscraper
 scraper = cloudscraper.create_scraper()
-link = input("Quizlet Link")
-method = input("Choose a method, <<, >> , <>")
+link = input("https://quizlet.com/gb/1139400202/french-travel-vocabulary-airports-accommodation-and-activities-flash-cards/?i=5k11wn&x=1jqt")
+method = input(">>")
 response = scraper.get(url=link)
 #print(response.text)
 soup = BeautifulSoup(response.text, 'html.parser')
